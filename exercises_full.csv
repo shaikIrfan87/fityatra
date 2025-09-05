@@ -1,0 +1,51 @@
+exercise,body_part,intensity,duration_min,calories_burned
+Push Ups,Chest,High,15,100
+Pull Ups,Back,High,10,120
+Squats,Legs,High,20,150
+Lunges,Legs,Medium,15,90
+Plank,Core,Medium,5,40
+Mountain Climbers,Core,High,10,110
+Jump Rope,Cardio,High,15,200
+Burpees,Full Body,High,10,120
+Bicep Curls,Arms,Medium,15,70
+Tricep Dips,Arms,Medium,12,65
+Leg Press,Legs,Medium-High,20,130
+Bench Press,Chest,Medium-High,15,140
+Deadlift,Back,High,12,180
+Shoulder Press,Shoulders,Medium,15,100
+Crunches,Core,Low,10,50
+Russian Twists,Core,Medium,12,60
+Glute Bridges,Legs,Low,15,70
+Calf Raises,Legs,Low,12,50
+Side Plank,Core,Low,5,30
+Yoga Sun Salutation,Full Body,Very Low,20,60
+Cycling,Cardio,Medium-High,30,250
+Running,Cardio,High,20,300
+Walking,Cardio,Low,30,100
+Swimming,Full Body,High,30,280
+Rowing,Back,Medium-High,20,200
+Hiking,Cardio,Medium,45,250
+Dumbbell Rows,Back,Medium,15,110
+Leg Raises,Core,Low,12,40
+Side Lunges,Legs,Medium,15,80
+Jump Squats,Legs,High,10,130
+High Knees,Cardio,High,10,120
+Skipping,Cardio,Medium,12,150
+Pilates Roll Up,Core,Low,8,35
+Stretching Routine,Full Body,Very Low,20,40
+Resistance Band Rows,Back,Low,15,70
+Incline Push Ups,Chest,Low,12,60
+Chest Fly,Chest,Medium,12,90
+Overhead Dumbbell Press,Shoulders,Medium,12,85
+Arnold Press,Shoulders,Medium-High,15,120
+Side Lateral Raise,Shoulders,Low,12,45
+Front Raise,Shoulders,Low,12,40
+Pull Down Machine,Back,Medium,15,100
+Lat Pulldown,Back,Medium-High,15,130
+Step Ups,Legs,Medium,12,80
+Box Jumps,Legs,High,10,140
+Kettlebell Swings,Full Body,High,15,200
+Farmer’s Carry,Full Body,Medium,10,120
+Medicine Ball Slams,Full Body,High,10,150
+Treadmill Walk,Cardio,Low,20,90
+Elliptical,Cardio,Medium,20,150

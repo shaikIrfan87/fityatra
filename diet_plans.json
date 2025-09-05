@@ -1,0 +1,24 @@
+[
+  {
+    "location": "india",
+    "diet_type": "veg",
+    "meal_type": "breakfast",
+    "food_item": "Poha",
+    "quantity_g": 150,
+    "calories": 250,
+    "protein_g": 5,
+    "carbs_g": 45,
+    "fat_g": 5
+  },
+  {
+    "location": "india",
+    "diet_type": "non-veg",
+    "meal_type": "lunch",
+    "food_item": "Chicken Curry with Brown Rice",
+    "quantity_g": 300,
+    "calories": 450,
+    "protein_g": 30,
+    "carbs_g": 40,
+    "fat_g": 18
+  }
+]

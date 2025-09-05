@@ -1,0 +1,151 @@
+location,diet_type,meal,food_item,base_quantity,base_calories,protein,carbs,fat
+india,veg,breakfast,Quinoa Salad,136g,414,22,15,6
+india,veg,lunch,Chickpea Bowl,255g,475,17,49,6
+india,veg,dinner,Quinoa Salad,228g,414,22,46,6
+india,non-veg,breakfast,Chicken Salad,217g,198,14,15,13
+india,non-veg,lunch,Turkey Wrap,279g,396,16,49,13
+india,non-veg,dinner,Chicken Salad,132g,198,14,46,13
+usa,veg,breakfast,Quinoa Salad,136g,195,22,52,23
+usa,veg,lunch,Oats Upma,241g,507,29,13,23
+usa,veg,dinner,Paneer Tikka,241g,515,34,11,23
+usa,non-veg,breakfast,Chicken Salad,217g,327,14,52,9
+usa,non-veg,lunch,Grilled Chicken,261g,205,33,13,9
+usa,non-veg,dinner,Egg Omelette,270g,227,33,11,9
+uk,veg,breakfast,Quinoa Salad,136g,225,22,65,7
+uk,veg,lunch,Vegetable Curry,100g,464,33,69,7
+uk,veg,dinner,Dal Tadka,122g,349,32,11,7
+uk,non-veg,breakfast,Chicken Salad,217g,271,14,65,14
+uk,non-veg,lunch,Fish Curry,146g,159,12,69,14
+uk,non-veg,dinner,Baked Salmon,172g,418,25,11,14
+canada,veg,breakfast,Oats Upma,140g,210,29,62,22
+canada,veg,lunch,Oats Upma,241g,210,29,59,22
+canada,veg,dinner,Chickpea Bowl,248g,180,17,67,22
+canada,non-veg,breakfast,Grilled Chicken,194g,524,33,62,7
+canada,non-veg,lunch,Grilled Chicken,261g,524,33,59,7
+canada,non-veg,dinner,Turkey Wrap,237g,513,16,67,7
+australia,veg,breakfast,Paneer Tikka,190g,399,34,33,14
+australia,veg,lunch,Paneer Tikka,198g,399,34,31,14
+australia,veg,dinner,Paneer Tikka,241g,399,34,54,14
+australia,non-veg,breakfast,Egg Omelette,287g,467,33,33,5
+australia,non-veg,lunch,Egg Omelette,117g,467,33,31,5
+australia,non-veg,dinner,Egg Omelette,270g,467,33,54,5
+japan,veg,breakfast,Quinoa Salad,136g,365,22,10,14
+japan,veg,lunch,Vegetable Curry,100g,294,33,68,14
+japan,veg,dinner,Chickpea Bowl,248g,337,17,49,14
+japan,non-veg,breakfast,Chicken Salad,217g,338,14,10,19
+japan,non-veg,lunch,Fish Curry,146g,260,12,68,19
+japan,non-veg,dinner,Turkey Wrap,237g,435,16,49,19
+china,veg,breakfast,Quinoa Salad,136g,203,22,15,10
+china,veg,lunch,Dal Tadka,122g,245,32,46,10
+china,veg,dinner,Tofu Stir Fry,290g,193,10,69,10
+china,non-veg,breakfast,Chicken Salad,217g,194,14,15,13
+china,non-veg,lunch,Baked Salmon,233g,397,25,46,13
+china,non-veg,dinner,Shrimp Stir Fry,125g,458,26,69,13
+italy,veg,breakfast,Paneer Tikka,190g,529,34,29,7
+italy,veg,lunch,Paneer Tikka,198g,529,34,50,7
+italy,veg,dinner,Vegetable Curry,212g,486,33,60,7
+italy,non-veg,breakfast,Egg Omelette,287g,427,33,29,23
+italy,non-veg,lunch,Egg Omelette,117g,427,33,50,23
+italy,non-veg,dinner,Fish Curry,182g,470,12,60,23
+france,veg,breakfast,Vegetable Curry,290g,200,33,61,6
+france,veg,lunch,Vegetable Curry,100g,200,33,46,6
+france,veg,dinner,Oats Upma,182g,340,29,46,6
+france,non-veg,breakfast,Fish Curry,128g,530,12,61,17
+france,non-veg,lunch,Fish Curry,146g,530,12,46,17
+france,non-veg,dinner,Grilled Chicken,151g,533,33,46,17
+mexico,veg,breakfast,Paneer Tikka,190g,388,34,26,5
+mexico,veg,lunch,Dal Tadka,122g,535,32,50,5
+mexico,veg,dinner,Quinoa Salad,228g,354,22,22,5
+mexico,non-veg,breakfast,Egg Omelette,287g,294,33,26,14
+mexico,non-veg,lunch,Baked Salmon,233g,162,25,50,14
+mexico,non-veg,dinner,Chicken Salad,132g,478,14,22,14
+brazil,veg,breakfast,Tofu Stir Fry,120g,294,10,10,7
+brazil,veg,lunch,Tofu Stir Fry,183g,294,10,55,7
+brazil,veg,dinner,Oats Upma,182g,218,29,68,7
+brazil,non-veg,breakfast,Shrimp Stir Fry,173g,261,26,10,8
+brazil,non-veg,lunch,Shrimp Stir Fry,261g,261,26,55,8
+brazil,non-veg,dinner,Grilled Chicken,151g,510,33,68,8
+spain,veg,breakfast,Tofu Stir Fry,120g,391,10,25,20
+spain,veg,lunch,Chickpea Bowl,255g,526,17,56,20
+spain,veg,dinner,Oats Upma,182g,535,29,10,20
+spain,non-veg,breakfast,Shrimp Stir Fry,173g,447,26,25,11
+spain,non-veg,lunch,Turkey Wrap,279g,475,16,56,11
+spain,non-veg,dinner,Grilled Chicken,151g,344,33,10,11
+germany,veg,breakfast,Quinoa Salad,136g,444,22,63,6
+germany,veg,lunch,Vegetable Curry,100g,467,33,42,6
+germany,veg,dinner,Quinoa Salad,228g,444,22,60,6
+germany,non-veg,breakfast,Chicken Salad,217g,467,14,63,12
+germany,non-veg,lunch,Fish Curry,146g,276,12,42,12
+germany,non-veg,dinner,Chicken Salad,132g,467,14,60,12
+russia,veg,breakfast,Oats Upma,140g,318,29,36,19
+russia,veg,lunch,Vegetable Curry,100g,310,33,66,19
+russia,veg,dinner,Dal Tadka,122g,221,32,11,19
+russia,non-veg,breakfast,Grilled Chicken,194g,235,33,36,16
+russia,non-veg,lunch,Fish Curry,146g,334,12,66,16
+russia,non-veg,dinner,Baked Salmon,172g,199,25,11,16
+south_africa,veg,breakfast,Oats Upma,140g,424,29,49,6
+south_africa,veg,lunch,Quinoa Salad,189g,303,22,46,6
+south_africa,veg,dinner,Vegetable Curry,212g,160,33,40,6
+south_africa,non-veg,breakfast,Grilled Chicken,194g,283,33,49,13
+south_africa,non-veg,lunch,Chicken Salad,132g,522,14,46,13
+south_africa,non-veg,dinner,Fish Curry,182g,184,12,40,13
+egypt,veg,breakfast,Chickpea Bowl,117g,428,17,49,18
+egypt,veg,lunch,Tofu Stir Fry,183g,266,10,60,18
+egypt,veg,dinner,Oats Upma,182g,431,29,17,18
+egypt,non-veg,breakfast,Turkey Wrap,212g,418,16,49,20
+egypt,non-veg,lunch,Shrimp Stir Fry,261g,489,26,60,20
+egypt,non-veg,dinner,Grilled Chicken,151g,266,33,17,20
+turkey,veg,breakfast,Dal Tadka,121g,258,32,15,13
+turkey,veg,lunch,Paneer Tikka,198g,208,34,53,13
+turkey,veg,dinner,Dal Tadka,122g,258,32,52,13
+turkey,non-veg,breakfast,Baked Salmon,245g,178,25,15,19
+turkey,non-veg,lunch,Egg Omelette,117g,211,33,53,19
+turkey,non-veg,dinner,Baked Salmon,172g,178,25,52,19
+thailand,veg,breakfast,Oats Upma,140g,331,29,68,19
+thailand,veg,lunch,Paneer Tikka,198g,461,34,33,19
+thailand,veg,dinner,Vegetable Curry,212g,181,33,29,19
+thailand,non-veg,breakfast,Grilled Chicken,194g,433,33,68,15
+thailand,non-veg,lunch,Egg Omelette,117g,324,33,33,15
+thailand,non-veg,dinner,Fish Curry,182g,400,12,29,15
+indonesia,veg,breakfast,Paneer Tikka,190g,282,34,55,14
+indonesia,veg,lunch,Dal Tadka,122g,184,32,58,14
+indonesia,veg,dinner,Paneer Tikka,241g,282,34,19,14
+indonesia,non-veg,breakfast,Egg Omelette,287g,436,33,55,23
+indonesia,non-veg,lunch,Baked Salmon,233g,280,25,58,23
+indonesia,non-veg,dinner,Egg Omelette,270g,436,33,19,23
+mediterranean,veg,breakfast,Dal Tadka,121g,209,32,68,23
+mediterranean,veg,lunch,Vegetable Curry,100g,383,33,64,23
+mediterranean,veg,dinner,Quinoa Salad,228g,306,22,64,23
+mediterranean,non-veg,breakfast,Baked Salmon,245g,278,25,68,5
+mediterranean,non-veg,lunch,Fish Curry,146g,475,12,64,5
+mediterranean,non-veg,dinner,Chicken Salad,132g,542,14,64,5
+middle_east,veg,breakfast,Quinoa Salad,136g,247,22,47,14
+middle_east,veg,lunch,Vegetable Curry,100g,150,33,52,14
+middle_east,veg,dinner,Oats Upma,182g,475,29,18,14
+middle_east,non-veg,breakfast,Chicken Salad,217g,420,14,47,16
+middle_east,non-veg,lunch,Fish Curry,146g,371,12,52,16
+middle_east,non-veg,dinner,Grilled Chicken,151g,277,33,18,16
+korea,veg,breakfast,Tofu Stir Fry,120g,479,10,20,18
+korea,veg,lunch,Oats Upma,241g,195,29,38,18
+korea,veg,dinner,Oats Upma,182g,195,29,15,18
+korea,non-veg,breakfast,Shrimp Stir Fry,173g,443,26,20,21
+korea,non-veg,lunch,Grilled Chicken,261g,379,33,38,21
+korea,non-veg,dinner,Grilled Chicken,151g,379,33,15,21
+vietnam,veg,breakfast,Dal Tadka,121g,166,32,66,24
+vietnam,veg,lunch,Tofu Stir Fry,183g,225,10,31,24
+vietnam,veg,dinner,Oats Upma,182g,319,29,49,24
+vietnam,non-veg,breakfast,Baked Salmon,245g,287,25,66,20
+vietnam,non-veg,lunch,Shrimp Stir Fry,261g,319,26,31,20
+vietnam,non-veg,dinner,Grilled Chicken,151g,377,33,49,20
+philippines,veg,breakfast,Vegetable Curry,290g,159,33,20,16
+philippines,veg,lunch,Dal Tadka,122g,194,32,22,16
+philippines,veg,dinner,Tofu Stir Fry,290g,175,10,66,16
+philippines,non-veg,breakfast,Fish Curry,128g,295,12,20,16
+philippines,non-veg,lunch,Baked Salmon,233g,264,25,22,16
+philippines,non-veg,dinner,Shrimp Stir Fry,125g,251,26,66,16
+argentina,veg,breakfast,Paneer Tikka,190g,215,34,24,22
+argentina,veg,lunch,Paneer Tikka,198g,215,34,38,22
+argentina,veg,dinner,Dal Tadka,122g,310,32,30,22
+argentina,non-veg,breakfast,Egg Omelette,287g,157,33,24,8
+argentina,non-veg,lunch,Egg Omelette,117g,157,33,38,8
+argentina,non-veg,dinner,Baked Salmon,172g,401,25,30,8

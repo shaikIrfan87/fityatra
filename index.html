@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fitness Challenge Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <img src="fityatra.png" alt="Fityatra Logo" style="max-width: 120px; display: block; margin: 0 auto 20px;">
+    <h1>🏋️‍♂️ Fitness Challenge Planner</h1>
+
+    <form id="fitness-form">
+      <div class="form-grid">
+        <div class="form-group">
+          <label for="age">Age</label>
+          <input type="number" id="age" required min="10" max="100" placeholder="Enter your age">
+        </div>
+
+        <div class="form-group">
+          <label for="gender">Gender</label>
+          <select id="gender" required>
+            <option value="" disabled selected>Select</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="weight">Weight (kg)</label>
+          <input type="number" id="weight" step="0.1" required min="30" placeholder="e.g. 65.5">
+        </div>
+
+        <div class="form-group">
+          <label for="height">Height (cm)</label>
+          <input type="number" id="height" required min="100" placeholder="e.g. 170">
+        </div>
+
+        <div class="form-group">
+          <label for="diet_pref">Diet Preference</label>
+          <select id="diet_pref" required>
+            <option value="" disabled selected>Select</option>
+            <option value="veg">Vegetarian</option>
+            <option value="non-veg">Non-Vegetarian</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="location">Cuisine Preference</label>
+          <select id="location" required>
+            <option value="" disabled selected>Select</option>
+            <option value="india">India</option>
+            <option value="usa">USA</option>
+            <option value="uk">UK</option>
+            <option value="japan">Japan</option>
+            <option value="italy">Italy</option>
+            <option value="mexico">Mexico</option>
+            <option value="mediterranean">Mediterranean</option>
+            <option value="korea">Korea</option>
+          </select>
+        </div>
+
+        <div class="form-group full-width">
+          <label for="challenge_days">Challenge Duration</label>
+          <select id="challenge_days" required>
+            <option value="" disabled selected>Select</option>
+            <option value="30">30 Days</option>
+            <option value="60">60 Days</option>
+            <option value="90">90 Days</option>
+            <option value="120">120 Days</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="button-container">
+        <button type="submit">Generate My Plan</button>
+      </div>
+
+      <div id="plan-output" class="hidden"></div>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
