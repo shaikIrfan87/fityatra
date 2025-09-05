@@ -28,10 +28,15 @@ FitYatra is a full-stack web application designed to generate personalized daily
 
 ## 📁 File Structure
 ├── app.py              # Main Flask backend server and core logic
+
 ├── diet_plans_full.csv # Dataset containing diet and nutrition information
+
 ├── exercises_full.csv  # Dataset containing exercise information
+
 ├── index.html          # Frontend HTML page for user input
+
 ├── script.js           # JavaScript for form submission and API calls
+
 └── style.css           # CSS for styling the user interface
 
 
